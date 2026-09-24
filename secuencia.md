@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
   autonumber
   actor Customer
@@ -13,3 +14,4 @@ sequenceDiagram
   deactivate API
   Web-->>Customer: Order confirmed
   Note over Customer,Bank: One order, one transaction
+```
